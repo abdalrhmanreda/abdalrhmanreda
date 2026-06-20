@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=300&section=header&text=Abdalrhman%20Reda&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=55&desc=Flutter%20%7C%20Full%20Stack%20Developer&descAlignY=71&descAlign=62" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=300&section=header&text=Abdalrhman%20Reda&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=50&desc=Software%20Engineer%20%7C%20Flutter%20%26%20Python&descAlignY=70&descAlign=62" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A177F7&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=100&lines=Mobile+Development+Excellence;Full+Stack+Engineer;Flutter+%7C+Python+%7C+Godot" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A177F7&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=100&lines=Mobile+Developer+%7C+Flutter+%26+Dart;Game+Dev+Enthusiast+%7C+Godot+Engine;Backend+Engineer+%7C+Python+%26+Node.js" />
 </a>
 </p>
 
@@ -29,9 +29,9 @@
 <table align="center" width="100%">
   <tr>
     <td align="center" width="20%">
-      <img src="https://res.cloudinary.com/drgptawcj/image/upload/v1780854146/noon_q5ee9x.png" width="80" style="border-radius: 20px;"/>
+      <img src="https://res.cloudinary.com/drgptawcj/image/upload/v1781961485/yusr_lbgetr.png" width="80" style="border-radius: 20px;"/>
       <br/>
-      <b>ن Noon</b>
+      <b>يُسْر Yusr</b>
       <br/>
       <a href="https://play.google.com/store/apps/details?id=com.nooralhuda.noor"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=google-play&logoColor=white" /></a>
       <a href="https://apps.apple.com/eg/app/%D9%86-noon-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D9%88%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1/id6759193445"><img src="https://img.shields.io/badge/App_Store-000000?style=flat&logo=apple&logoColor=white" /></a>
@@ -43,6 +43,14 @@
       <br/>
       <a href="https://play.google.com/store/apps/details?id=com.mehlmanmedical.qbank"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=google-play&logoColor=white" /></a>
       <a href="https://apps.apple.com/us/app/mehlman-qbank/id6756009026"><img src="https://img.shields.io/badge/App_Store-000000?style=flat&logo=apple&logoColor=white" /></a>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://res.cloudinary.com/drgptawcj/image/upload/v1781961484/mac_convention_igscgp.png" width="80" style="border-radius: 20px;"/>
+      <br/>
+      <b>MAC Convention</b>
+      <br/>
+      <a href="https://play.google.com/store/apps/details?id=ca.macnet.maclink.convention"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=google-play&logoColor=white" /></a>
+      <a href="https://apps.apple.com/eg/app/mac-convention/id6778484730"><img src="https://img.shields.io/badge/App_Store-000000?style=flat&logo=apple&logoColor=white" /></a>
     </td>
     <td align="center" width="20%">
       <img src="https://res.cloudinary.com/drgptawcj/image/upload/v1780854144/mac_duwjml.png" width="80" style="border-radius: 20px;"/>
@@ -60,6 +68,8 @@
       <a href="https://play.google.com/store/apps/details?id=com.elitelearn.edu"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=google-play&logoColor=white" /></a>
       <a href="https://apps.apple.com/eg/app/elite-learn/id6742842703"><img src="https://img.shields.io/badge/App_Store-000000?style=flat&logo=apple&logoColor=white" /></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="20%">
       <img src="https://res.cloudinary.com/drgptawcj/image/upload/v1780854143/tashkeel_aq5dv3.png" width="80" style="border-radius: 20px;"/>
       <br/>
