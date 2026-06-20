@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=300&section=header&text=Abdalrhman%20Reda&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Software%20Engineer%20%7C%20Mobile%20Architect%20%7C%20Code%20Craftsman&descAlignY=55&descSize=18&descColor=A177F7" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=300&section=header&text=Abdalrhman%20Reda&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=55&desc=Flutter%20%7C%20Full%20Stack%20Developer&descAlignY=71&descAlign=62" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A177F7&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=100&lines=%F0%9F%93%B1+Software+Engineer+%7C+Flutter+%26+Python;%F0%9F%8E%AE+Flutter+%E2%80%A2+Game+Dev+%E2%80%A2+Cross-Platform;%F0%9F%92%BB+3%2B+Years+%E2%80%A2+50%2B+Apps+Built" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A177F7&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=100&lines=Mobile+Development+Excellence;Full+Stack+Engineer;Flutter+%7C+Python+%7C+Godot" alt="Typing SVG" />
 </a>
 </p>
 
@@ -75,7 +75,7 @@
 
 ## 🎯 **TECH WARRIOR** | 💎 **CODE ARCHITECT** | 🔥 **FLUTTER MASTER**
 
-</div>
+<div align="center">
 
 ```dart
 class AbdalrhmanReda extends Developer {
@@ -102,8 +102,6 @@ class AbdalrhmanReda extends Developer {
   String getFunFact() => '💡 There are two ways to write error-free programs;\n    only the third one works! 😄';
 }
 ```
-
-<div align="center">
 
 ---
 
@@ -233,6 +231,6 @@ class AbdalrhmanReda extends Developer {
   <b>Thanks for stopping by! Let's build something amazing together! 🚀</b>
   <br/>
   <br/>
-
+</p>
 
 </div>
