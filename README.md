@@ -1,10 +1,13 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=300&section=header&text=Abdalrhman%20Reda&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=50&desc=Software%20Engineer%20%7C%20Flutter%20%26%20Python&descAlignY=70&descAlign=62" />
+
+
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A177F7&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=100&lines=Mobile+Developer+%7C+Flutter+%26+Dart;Game+Dev+Enthusiast+%7C+Godot+Engine;Backend+Engineer+%7C+Python+%26+Node.js" />
-</a>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A177F7&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=100&lines=Software+Engineer+%7C+Flutter+%26+Dart;Backend+Engineer+%7C+Python+%26+Django" />
+  </a>
 </p>
+
+
 
 <br/>
 
@@ -17,10 +20,6 @@
 
 <br/>
 
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/63050133/156676671-d5b2e362-97d4-4404-9447-dd71ddfea82f.gif" width="600" style="border-radius: 10px;"/>
-</p>
 
 ---
 
