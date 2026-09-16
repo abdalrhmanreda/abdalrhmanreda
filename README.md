@@ -20,13 +20,18 @@
 
 <br/>
 
-
----
-
 ## 📱 **PUBLISHED APPS**
 
 <table align="center" width="100%">
   <tr>
+    <td align="center" width="20%">
+      <img src="https://res.cloudinary.com/drgptawcj/image/upload/v1789578872/alarmiq_logo_w64x9f.png" width="80" style="border-radius: 20px;"/>
+      <br/>
+      <b>Alarmiq</b>
+      <br/>
+      <a href="https://play.google.com/store/apps/details?id=com.alarmiq.app"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=google-play&logoColor=white" /></a>
+      <a href="https://apps.apple.com/us/app/alarmiq/id6797606606"><img src="https://img.shields.io/badge/App_Store-000000?style=flat&logo=apple&logoColor=white" /></a>
+    </td>
     <td align="center" width="20%">
       <img src="https://res.cloudinary.com/drgptawcj/image/upload/v1781961485/yusr_lbgetr.png" width="80" style="border-radius: 20px;"/>
       <br/>
@@ -59,6 +64,8 @@
       <a href="https://play.google.com/store/apps/details?id=com.mac.maclink"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=google-play&logoColor=white" /></a>
       <a href="https://apps.apple.com/eg/app/maclink/id6502847350"><img src="https://img.shields.io/badge/App_Store-000000?style=flat&logo=apple&logoColor=white" /></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="20%">
       <img src="https://res.cloudinary.com/drgptawcj/image/upload/v1785237993/logo_s4rhrs.png" width="80" style="border-radius: 20px;"/>
       <br/>
@@ -67,8 +74,6 @@
       <a href="https://play.google.com/store/apps/details?id=ca.macnet.maclink.work&pli=1"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=google-play&logoColor=white" /></a>
       <a href="https://apps.apple.com/eg/app/mac-work/id6783499971"><img src="https://img.shields.io/badge/App_Store-000000?style=flat&logo=apple&logoColor=white" /></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="20%">
       <img src="https://res.cloudinary.com/drgptawcj/image/upload/v1780854143/tashkeel_aq5dv3.png" width="80" style="border-radius: 20px;"/>
       <br/>
@@ -77,7 +82,6 @@
       <a href="https://play.google.com/store/apps/details?id=com.kaderisoft.tashkil"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=google-play&logoColor=white" /></a>
       <a href="https://apps.apple.com/eg/app/%D8%AD%D8%B1%D9%88%D9%81%D9%83/id1483869237"><img src="https://img.shields.io/badge/App_Store-000000?style=flat&logo=apple&logoColor=white" /></a>
     </td>
-        </td>
     <td align="center" width="20%">
       <img src="https://res.cloudinary.com/drgptawcj/image/upload/v1780854143/elite_ao3o17.jpg" width="80" style="border-radius: 20px;"/>
       <br/>
@@ -87,10 +91,11 @@
       <a href="https://apps.apple.com/eg/app/elite-learn/id6742842703"><img src="https://img.shields.io/badge/App_Store-000000?style=flat&logo=apple&logoColor=white" /></a>
     </td>
   </tr>
-  
 </table>
 
 ---
+
+
 
 ## 🎯 **TECH WARRIOR** | 💎 **CODE ARCHITECT** | 🔥 **FLUTTER MASTER**
 
