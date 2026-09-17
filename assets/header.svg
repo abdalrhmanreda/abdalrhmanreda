@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270" role="img" aria-label="Abdalrhman Reda — Software Engineer, Flutter and Dart, Python and Django">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%"   stop-color="#38BDF8"/>
+      <stop offset="55%"  stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .name { font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            font-size: 110px; font-weight: 800; letter-spacing: -3px; }
+    .role { font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            font-size: 31px; font-weight: 600; letter-spacing: 0.5px; fill: #7E8DA3; }
+    .dot  { fill: #94A3B8; }
+  </style>
+
+  <text class="name" x="600" y="130" text-anchor="middle" fill="url(#g)">Abdalrhman Reda</text>
+  <rect x="540" y="166" width="120" height="5" rx="2.5" fill="url(#g)"/>
+  <text class="role" x="600" y="228" text-anchor="middle">Software Engineer<tspan class="dot" dx="14" dy="0">·</tspan><tspan dx="14">Flutter &amp; Dart</tspan><tspan class="dot" dx="14">·</tspan><tspan dx="14">Python &amp; Django</tspan></text>
+</svg>
