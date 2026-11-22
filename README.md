@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/abdalrhmanreda/abdalrhmanreda/main/assets/header.svg" alt="Abdalrhman Reda — Software Engineer · Flutter · Python" width="100%" />
 
-<sub>9 apps live on the App Store &amp; Google Play</sub>
+<sub>10 apps live on the App Store &amp; Google Play</sub>
 
 <br/>
 
@@ -24,6 +24,14 @@
 <table>
   <tr>
     <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.alsafwa.staff">
+        <img src="https://res.cloudinary.com/drgptawcj/image/upload/c_pad,b_white,w_160,h_160,r_36/v1795348526/WhatsApp_Image_2026-11-22_at_13.31.39_ef0gr1.jpg" width="76" />
+      </a>
+      <br/><b>Kmtra</b><br/>
+      <a href="https://play.google.com/store/apps/details?id=com.alsafwa.staff"><img src="https://img.shields.io/badge/Play-0D1117?style=flat-square&logo=google-play&logoColor=3B82F6" /></a>
+      <a href="https://apps.apple.com/us/app/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%B5%D9%81%D9%88%D8%A9/id6830377899"><img src="https://img.shields.io/badge/App_Store-0D1117?style=flat-square&logo=apple&logoColor=38BDF8" /></a>
+    </td>
+    <td align="center" width="33%">
       <a href="https://play.google.com/store/apps/details?id=com.alarmiq.app">
         <img src="https://res.cloudinary.com/drgptawcj/image/upload/c_fill,w_160,h_160,r_36/v1789578872/alarmiq_logo_w64x9f.png" width="76" />
       </a>
@@ -39,6 +47,8 @@
       <a href="https://play.google.com/store/apps/details?id=com.nooralhuda.noor"><img src="https://img.shields.io/badge/Play-0D1117?style=flat-square&logo=google-play&logoColor=3B82F6" /></a>
       <a href="https://apps.apple.com/eg/app/%D9%86-noon-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D9%88%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1/id6759193445"><img src="https://img.shields.io/badge/App_Store-0D1117?style=flat-square&logo=apple&logoColor=38BDF8" /></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="33%">
       <a href="https://play.google.com/store/apps/details?id=com.mehlmanmedical.qbank">
         <img src="https://res.cloudinary.com/drgptawcj/image/upload/c_fill,w_160,h_160,r_36/v1780854144/mehlman_jsdqnc.png" width="76" />
@@ -47,8 +57,6 @@
       <a href="https://play.google.com/store/apps/details?id=com.mehlmanmedical.qbank"><img src="https://img.shields.io/badge/Play-0D1117?style=flat-square&logo=google-play&logoColor=3B82F6" /></a>
       <a href="https://apps.apple.com/us/app/mehlman-qbank/id6756009026"><img src="https://img.shields.io/badge/App_Store-0D1117?style=flat-square&logo=apple&logoColor=38BDF8" /></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="33%">
       <a href="https://play.google.com/store/apps/details?id=com.mac.maclink">
         <img src="https://res.cloudinary.com/drgptawcj/image/upload/c_fill,w_160,h_160,r_36/v1780854144/mac_duwjml.png" width="76" />
@@ -65,6 +73,8 @@
       <a href="https://play.google.com/store/apps/details?id=ca.macnet.maclink.convention"><img src="https://img.shields.io/badge/Play-0D1117?style=flat-square&logo=google-play&logoColor=3B82F6" /></a>
       <a href="https://apps.apple.com/eg/app/mac-convention/id6778484730"><img src="https://img.shields.io/badge/App_Store-0D1117?style=flat-square&logo=apple&logoColor=38BDF8" /></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="33%">
       <a href="https://play.google.com/store/apps/details?id=ca.macnet.maclink.work">
         <img src="https://res.cloudinary.com/drgptawcj/image/upload/c_fill,w_160,h_160,r_36/v1785237993/logo_s4rhrs.png" width="76" />
@@ -73,8 +83,6 @@
       <a href="https://play.google.com/store/apps/details?id=ca.macnet.maclink.work"><img src="https://img.shields.io/badge/Play-0D1117?style=flat-square&logo=google-play&logoColor=3B82F6" /></a>
       <a href="https://apps.apple.com/eg/app/mac-work/id6783499971"><img src="https://img.shields.io/badge/App_Store-0D1117?style=flat-square&logo=apple&logoColor=38BDF8" /></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="33%">
       <a href="https://play.google.com/store/apps/details?id=ca.zakathouse&amp;hl=en">
         <img src="https://res.cloudinary.com/drgptawcj/image/upload/c_fill,w_160,h_160,r_36/v1794140298/logo_zakat_house_square_xrmg3u.png" width="76" />
@@ -91,6 +99,8 @@
       <a href="https://play.google.com/store/apps/details?id=com.kaderisoft.tashkil"><img src="https://img.shields.io/badge/Play-0D1117?style=flat-square&logo=google-play&logoColor=3B82F6" /></a>
       <a href="https://apps.apple.com/eg/app/%D8%AD%D8%B1%D9%88%D9%81%D9%83/id1483869237"><img src="https://img.shields.io/badge/App_Store-0D1117?style=flat-square&logo=apple&logoColor=38BDF8" /></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="33%">
       <a href="https://play.google.com/store/apps/details?id=com.elitelearn.edu">
         <img src="https://res.cloudinary.com/drgptawcj/image/upload/c_fill,w_160,h_160,r_36/v1780854143/elite_ao3o17.jpg" width="76" />
