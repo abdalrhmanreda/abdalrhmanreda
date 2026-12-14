@@ -166,8 +166,8 @@ class AbdalrhmanReda extends FlutterEngineer {
 
 <a href="mailto:abdalrhamanreda4@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=A3E635" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/abdalrhman-reda-mohamed-b24a11226/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=4ADE80" alt="LinkedIn"/></a>
-<a href="https://abdalrhmanreda.tech"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=22C55E" alt="Portfolio"/></a>
-<a href="https://twitter.com/abdalr7manr3da"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X"/></a>
+<a href="https://abdalrhmanreda.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=22C55E" alt="Portfolio"/></a>
+<a href="https://twitter.com/abdalr7manreda"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X"/></a>
 <a href="https://www.youtube.com/channel/UCrheMyOIwn7-eriSe1xc8ag"><img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=4ADE80" alt="YouTube"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=abdalrhmanreda&style=flat-square&color=22C55E&label=profile+views" alt="Profile views" />
